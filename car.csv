@@ -1,0 +1,26 @@
+NAME,YEAR,KM_DRIVEN,FUEL,SELLER_TYPE,TRANSMISSION,OWNER,MILEAGE,ENGINE,MAX_POWER,SEATS,PRICE
+Maruti Swift,2014,72000,Petrol,Individual,Manual,First Owner,22,1248,74,5,350000
+Hyundai i20,2016,43000,Diesel,Dealer,Manual,Second Owner,21.9,1197,83,5,420000
+Honda City,2017,38000,Petrol,Individual,Automatic,First Owner,18,1497,117,5,550000
+Ford Figo,2012,67000,Petrol,Individual,Manual,First Owner,20,1196,98,5,200000
+Toyota Innova,2013,110000,Diesel,Individual,Manual,Second Owner,12,2494,102,7,800000
+Renault Kwid,2019,15000,Petrol,Dealer,Manual,First Owner,23.01,999,67,5,320000
+Mahindra XUV500,2015,88000,Diesel,Individual,Manual,First Owner,15.1,2179,140,7,1100000
+Tata Tiago,2018,24000,Petrol,Dealer,Manual,First Owner,23.84,1199,84,5,420000
+Volkswagen Polo,2016,56000,Petrol,Individual,Manual,First Owner,18.78,1198,74,5,350000
+Honda Amaze,2015,37000,Diesel,Individual,Manual,First Owner,25.8,1498,100,5,500000
+Hyundai Verna,2016,27000,Diesel,Individual,Manual,First Owner,24,1582,126.2,5,650000
+Suzuki Alto,2017,34000,Petrol,Dealer,Manual,First Owner,22.7,796,47.2,5,260000
+Maruti Wagon R,2015,92000,Petrol,Individual,Manual,Second Owner,20.5,998,67.1,5,210000
+Honda Jazz,2018,31000,Petrol,Individual,Automatic,First Owner,18.2,1199,89,5,570000
+Ford EcoSport,2014,65000,Diesel,Dealer,Manual,First Owner,23,1498,99,5,600000
+Toyota Fortuner,2016,80000,Diesel,Individual,Automatic,Second Owner,14.24,2755,174.5,7,1800000
+Volkswagen Vento,2015,49000,Petrol,Dealer,Manual,First Owner,15.04,1598,103.5,5,430000
+Maruti Baleno,2017,17000,Petrol,Individual,Manual,First Owner,21.4,1197,83,5,590000
+Tata Nexon,2019,12000,Diesel,Dealer,Manual,First Owner,23.97,1497,110,5,750000
+Renault Duster,2013,97000,Diesel,Individual,Manual,Second Owner,19.6,1461,108.5,5,370000
+Skoda Rapid,2018,10000,Petrol,Dealer,Automatic,First Owner,18.97,999,110,5,880000
+Hyundai Creta,2017,36000,Diesel,Individual,Manual,First Owner,21.38,1582,126.2,5,1030000
+Mahindra Scorpio,2014,95000,Diesel,Individual,Manual,Second Owner,15.4,2179,120,7,585000
+Honda BR-V,2019,9000,Petrol,Dealer,Automatic,First Owner,16,1497,119.3,7,1110000
+MG Hector,2020,5000,Petrol,Dealer,Manual,First Owner,14.62,1451,143,5,1300000
